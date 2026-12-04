@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container-fluid px-4">
+        <div class="left-nav d-flex flex-wrap align-items-center gap-3">
+          <div
+            class="icon fs-4 p-4 text-white d-flex justify-content-center align-items-center"
+          >
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <div>
+            <h1 class="fs-3 fw-bold">What's For Dinner</h1>
+            <small>Your daily meal inspiration</small>
+          </div>
+        </div>
+        <div class="right-nav d-none d-lg-flex d-flex flex-wrap gap-3 align-items-center">
+          <a href=""><i class="fa-solid fa-bookmark fs-5"></i></a>
+          <a href=""><i class="fa-solid fa-clock-rotate-left fs-5"></i></a>
+          <a href=""><i class="fa-solid fa-gear fs-5"></i></a>
+          <div>
+            <img
+              src="./images/imgi_1_avatar-4.jpg"
+              alt="profile-photo"
+              class="rounded-circle"
+            />
+          </div>
+        </div>
+        <div class="d-lg-none">
+    <i class="fa-solid fa-bars fs-3"></i>
+</div>
+      </div>
+    </nav>
+    <!-- Meals -->
+    <section class="meals">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-5 col-sm-12:h-(18.75rem) position-relative rounded-4 p-0">
+            <img
+            id="mealImage"
+              src="./images/imgi_2_photo-1455619452474-d2be8b1e70cd.jpg"
+              alt="sea-food-photo"
+              class="w-100 object-fit-cover photo rounded-start-4 "
+            />
+
+            <div
+              class="rate d-flex flex-wrap gap-2 align-items-center py-2 px-3 rounded-5 bg-white"
+            >
+              <i class="fa-solid fa-star text-warning"></i>
+              <h6 id="mealRate" >4.7</h6>
+              <small id="mealReview">(234 reviews) </small>
+            </div>
+            <div
+              class="detials d-flex flex-wrap gap-5 justify-content-center align-items-center bg-white py-3 rounded-4"
+            >
+              <div
+                class="prep-time d-flex flex-wrap flex-column align-items-center gap-1"
+              >
+                <i class="fa-solid fa-clock fs-4"></i>
+                <small>Prep Time </small>
+                <p id="prepTime" class="fw-bold">15 min</p>
+              </div>
+              <div
+                class="cook-time d-flex flex-wrap flex-column align-items-center gap-1"
+              >
+                <i class="fa-solid fa-fire-burner fs-4"></i>
+                <small >Cook Time </small>
+                <p id="cookTime" class="fw-bold">25 min</p>
+              </div>
+              <div
+                class="serving d-flex flex-wrap flex-column align-items-center gap-1"
+              >
+                <i class="fa-solid fa-users fs-4"></i>
+                <small >Servings </small>
+                <p id="servings" class="fw-bold">4 people</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-7 col-sm-12 line position-relative bg-white rounded-end-4 px-4">
+            <div
+              class="heading  d-flex flex-wrap justify-content-between align-items-center py-5"
+            >
+              <div class="left-contant">
+                <div class="hint">
+                  <small id="feature" class="hint-1 py-1 px-3 rounded-4">Intermediate</small>
+                  <small  id="features" class="hint-2 py-1 px-3 rounded-4 mx-2">Asian</small>
+                </div>
+                <h1 id="mealName" class="fw-bold my-2">Thai Green Curry</h1>
+                <p id="mealDescription">
+                  Vibrant and aromatic curry with vegetables and coconut milk
+                </p>
+              </div>
+              <div class="right-contant d-flex gap-2">
+                <i
+                  class="fa-solid fa-bookmark fs-5 py-3 px-4 rounded-3 d-flex align-items-center justify-content-center"
+                ></i>
+                <i
+                  class="fa-solid fa-share-nodes fs-5 py-3 px-4 rounded-3 d-flex align-items-center justify-content-center"
+                ></i>
+              </div>
+              <div
+                class="warning d-flex flex-wrap gap-2 rounded-3 justify-content-center align-items-center py-1 px-3 pe-5"
+              >
+                <i
+                  class="fa-solid fa-triangle-exclamation text-danger fs-4"
+                ></i>
+                <div>
+                  <h6 class="pt-2">Extended Preparation Time</h6>
+                  <p class="text-danger">
+                    This recipe requires more than 45 minutes to prepare. Plan
+                    accordingly!
+                  </p>
+                </div>
+              </div>
+            </div>
+            <ul class="nav nav-pills mb-3 pb-3" id="pills-tab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  id="pills-ingredients-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-ingredients"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-ingredients"
+                  aria-selected="true"
+                >
+                  <i class="fa-solid fa-list-check"></i>
+                  Ingredients
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="pills-instructions-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-instructions"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-instructions"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-book-open"></i>
+                  Instructions
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="pills-nutrition-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-nutrition"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-nutrition"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-chart-pie"></i>
+                  Nutrition
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="pills-chef-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-chef"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-chef"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-lightbulb"></i>
+                  Chef's Tips
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+              <div
+                class="tab-pane fade show active"
+                id="pills-ingredients"
+                role="tabpanel"
+                aria-labelledby="pills-ingredients-tab"
+                tabindex="0"
+              >
+                <ul class="list-unstyled" id="ingredientsList">
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      1
+                    </p>
+                    <p>2 tablespoons green curry paste</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      2
+                    </p>
+                    <p>400ml coconut milk</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      3
+                    </p>
+                    <p>300g chicken breast, sliced</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      4
+                    </p>
+                    <p>1 red bell pepper, sliced</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      5
+                    </p>
+                    <p>100g green beans</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      6
+                    </p>
+                    <p>1 eggplant, cubed</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      7
+                    </p>
+                    <p>2 tablespoons fish sauce</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      8
+                    </p>
+                    <p>1 tablespoon palm sugar</p>
+                  </li>
+                  <li class="d-flex flex-wrap gap-2 align-items-center">
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      9
+                    </p>
+                    <p>Fresh Thai basil leaves</p>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-instructions"
+                role="tabpanel"
+                aria-labelledby="pills-instructions-tab"
+                tabindex="0"
+              >
+                <ul class="list-unstyled" id="instructionsList">
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      1
+                    </p>
+                    <p>
+                      Heat a large pot or wok over medium heat. Add curry paste
+                      and cook for 1 <br />
+                      minute until fragrant.
+                    </p>
+                  </li>
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      2
+                    </p>
+                    <p>
+                      Add half the coconut milk and stir to combine with the
+                      curry paste.
+                    </p>
+                  </li>
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      3
+                    </p>
+                    <p>
+                      Add sliced chicken and cook until no longer pink, about 5
+                      minutes.
+                    </p>
+                  </li>
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      4
+                    </p>
+                    <p>
+                      Add remaining coconut milk, vegetables, fish sauce, and
+                      palm sugar.
+                    </p>
+                  </li>
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      5
+                    </p>
+                    <p>
+                      Simmer for 15-20 minutes until vegetables are tender and
+                      sauce has thickened.
+                    </p>
+                  </li>
+                  <li
+                    class="instructions d-flex flex-wrap gap-2 align-items-center"
+                  >
+                    <p
+                      class="number p-2 fw-bold text-white d-flex align-items-center justify-content-center"
+                    >
+                      6
+                    </p>
+                    <p>
+                      Stir in fresh Thai basil leaves. Serve hot with jasmine
+                      rice.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-nutrition"
+                role="tabpanel"
+                aria-labelledby="pills-nutrition-tab"
+                tabindex="0"
+              >
+                <div class="row p-3 g-4">
+                  <div class="col-md-6">
+                    <div 
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="calories d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Calories</p>
+                      </div>
+                      <div><p id="calories" class="m-0 fw-bold fs-4">420 kcal</p></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div 
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="protein d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Protein</p>
+                      </div>
+                      <div><p id="protein" class="m-0 fw-bold fs-4">26g</p></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div 
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="carb d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-wheat-awn"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Carbohydrates</p>
+                      </div>
+                      <div><p id="carb" class="m-0 fw-bold fs-4">22g</p></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div 
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="fat d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Fat</p>
+                      </div>
+                      <div><p id="fat" class="m-0 fw-bold fs-4">26g</p></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div 
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="fiber d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Fiber</p>
+                      </div>
+                      <div><p id="fiber" class="m-0 fw-bold fs-4">5g</p></div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div
+                      class="d-flex justify-content-between align-items-center rounded-4 p-3 bg-secondary-subtle"
+                    >
+                      <div class="sodium d-flex align-items-center gap-2">
+                        <div class="icon p-2 rounded-3">
+                          <i class="fa-solid fa-cube"></i>
+                        </div>
+                        <p class="m-0 fw-bold">Sodium</p>
+                      </div>
+                      <div><p  id="sodium" class="m-0 fw-bold fs-4">890mg</p></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-chef"
+                role="tabpanel"
+                aria-labelledby="pills-chef-tab"
+                tabindex="0"
+              >
+                
+             <div id="chefTipsList"><div class="chef d-flex flex-wrap gap-2 align-items-center p-4 rounded-3 my-2">
+              <i class="fa-solid fa-check d-flex align-items-center justify-content-center"></i>
+              <p class="m-0">Adjust spice level by using more or less curry paste</p>
+             </div>
+             <div class="chef d-flex flex-wrap gap-2 align-items-center p-4 rounded-3 my-2">
+              <i class="fa-solid fa-check d-flex align-items-center justify-content-center"></i>
+              <p class="m-0">Add vegetables in stages based on cooking time needed</p>
+             </div>
+             <div class="chef d-flex flex-wrap gap-2 align-items-center p-4 rounded-3 my-2">
+              <i class="fa-solid fa-check d-flex align-items-center justify-content-center"></i>
+              <p class="m-0">Fresh Thai basil is essential for authentic flavor</p>
+             </div>
+             <div class="chef d-flex flex-wrap gap-2 align-items-center p-4 rounded-3 my-2">
+              <i class="fa-solid fa-check d-flex align-items-center justify-content-center"></i>
+              <p class="m-0">Use full-fat coconut milk for richest, creamiest sauce</p>
+             </div></div>
+
+                </div>
+              </div>
+              <button id="nextMeal" class="btn try py-3 px-4 rounded-3 m-3"><i class="fa-solid fa-rotate me-4"></i>Try Another Recipe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

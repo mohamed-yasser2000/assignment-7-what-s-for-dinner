@@ -1,0 +1,282 @@
+*{
+    box-sizing: border-box;
+}
+body , h1 , h2 , h3 , h4 , h5 , h6 {
+    margin: 0;
+}
+
+
+/* Navbar */
+nav {
+    border-bottom:2px solid #FFEDD4;
+}
+nav .left-nav .icon{
+    background: linear-gradient( to left , #FD3F2A ,#f57f3f) ;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+nav .right-nav i{
+    color: #4A5565;
+    transition: all .5s ease;
+
+}
+nav .right-nav i:hover{
+    color: #F54900;
+}
+nav .right-nav img{
+    width: 45px;
+    border: .125rem solid #FFB86A;
+    cursor: pointer;
+}
+
+/* Meals */
+.meals{
+    background-color: #FFFAEA;
+    padding: 30px;
+
+}
+.meals .photo{
+    height: 100%;
+    
+}
+
+.rate{
+    width: fit-content;
+    position: absolute;
+    top: 10px;
+    left: 30px;
+}
+.detials {
+      position: absolute;
+    bottom: 10px;
+    left: 50px;
+    width: 80%;
+    margin: 0 auto;
+  
+}
+.detials .prep-time i{
+    color: #F54900;
+}
+.detials .cook-time i{
+    color: #da1a24;
+}
+.detials .serving i{
+    color: #2B7FFF;
+}
+.meals .heading .left-contant .hint .hint-1{
+    background-color: #DBFCE7;
+    color: #008236;
+}
+.meals .heading .left-contant .hint .hint-2{
+    background-color: #DBEAFE;
+    color: #1447E6;
+}
+.meals .heading .right-contant i{
+    background-color: #FFEDD4;
+    color: #F54900;
+    cursor: pointer;
+    transition: all .5s;
+}
+.meals .heading .right-contant i:hover{
+       background-color: #FFD6A7;
+       
+    
+}
+.meals .warning{
+   background-color: #FEF2F2;
+   border-left: 5px solid red;
+  
+
+}
+.meals .warning h6{
+    color: #9F0712;
+}
+ .nav-pills .nav-item .nav-link{
+ font-weight: bold;
+    color: #6A7282;
+    transition: all .25s;
+    background-color: transparent;
+
+}
+.nav-pills .nav-link.active{
+  color: #F54A00;
+  background-color: transparent;
+  position: relative;
+  
+}
+.nav-pills .nav-link.active::after{
+  content: "";
+  width: 100%;
+  height: 2px;
+  left: 0;
+  bottom: -3px;
+  border-radius: 10px;
+  background-color: #F54A00;
+  position: absolute;
+}
+
+.tab-content{
+    background-color: #FFFAEC;
+    border-radius: 30px;
+    padding: 20px;
+
+}
+#ingredientsList li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#ingredientsList li .number {
+    min-width: 38px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #ff6900;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+#ingredientsList li p:last-child {
+    margin: 0;
+}
+#instructionsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#instructionsList li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+#instructionsList .number {
+    min-width: 38px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #ff6900;
+    flex-shrink: 0;
+}
+
+#instructionsList .instruction-text {
+    margin: 0;
+    padding-top: 7px;
+    line-height: 1.6;
+    flex: 1;
+}
+
+/* .tab-pane{
+           height: 250px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+} */
+
+.tab-content .tab-pane li .number{
+    background-color: #FF6900;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.tab-content .tab-pane li.instructions .number{
+      background-color: #FF6900;
+    width: 40px;
+    height: 40px;
+    border-radius: 40%;
+}
+.tab-content .tab-pane .calories .icon{
+    color: #F54900;
+    background-color: #FFEDD4;
+    
+
+}
+.tab-content .tab-pane .protein .icon{
+    color: #155DFC;
+    background-color: #DBEAFE;
+    
+
+}
+.tab-content .tab-pane .carb .icon{
+    color: #D08700;
+    background-color: #FEF9C2;
+    
+
+}
+.tab-content .tab-pane .fat .icon{
+    color: #E7000B;
+    background-color: #FFE2E2;
+    
+
+}
+.tab-content .tab-pane .fiber .icon{
+    color: #00A63E;
+    background-color: #DBFCE7;
+    
+
+}
+.tab-content .tab-pane .sodium .icon{
+    color: #E60076;
+    background-color: #FCE7F3;
+    
+}
+.tab-content .tab-pane .chef{
+    background-color: #FFFBEB;   
+    border-left: 4px solid #FFB900;
+}
+.tab-content .tab-pane .chef i{
+    font-size: 15px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    color: white;
+    background-color: #E17100;
+
+}
+#chefTipsList{
+    background-color: white;
+}
+button.try{
+  color: white;
+    background: linear-gradient(to left , #FA2D35 ,#FF6600);
+    overflow: hidden;
+    transition: all .25s;
+    
+}
+button.try:hover{
+    color: white;
+     background: linear-gradient(to left , #f8171e ,#fc6500);
+     transform: scale(1.05);
+}
+/* .line::after{
+    content: "";
+    width: 95%;
+    height: 2px;
+    background-color: #d5d6da;
+    position: absolute;
+    bottom: 95px;
+    left: 20px;
+}
+.line::before{
+    content: "";
+    width: 95%;
+    height: 2px;
+    background-color: #dadce1;
+    position: absolute;
+    top: 40%;
+    left: 20px;
+} */
+.line{
+       height: 600px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
